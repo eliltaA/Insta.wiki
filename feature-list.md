@@ -2,7 +2,7 @@
 
 Insta is the instagram clone, a social media platform for photo sharing. It allows users to create accounts, share images, follow other users, and engage with posts through likes and comments. 
 
-1. Hosting (08/03/20xx):
+1. Hosting (08/03/2023):
 * Deploy the application to a hosting platform for public access.
 
 2. User Registration and Authentication:
