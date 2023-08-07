@@ -6,16 +6,19 @@
         id: 1,
         username: "ella_123",
         name: "Ella",
+        bio: "bla bla"
       },
       2: {
         id: 2,
         username: "dina_",
         name: "Dina",
+        bio: "bio placeHolder"
       },
       3: {
         id: 3,
         username: "jhonny",
         name: "Jhon",
+        bio: "bio placeHolder"
       }
     },
     posts: {
