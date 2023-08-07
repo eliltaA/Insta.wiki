@@ -22,26 +22,26 @@
       1: {
         id: 1,
         authorId: "1"
-        caption: "Good Vibes"  
+        caption: "Good Vibes"  ,
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       },
       2: {
         id: 2,
         authorId: "2"
-        caption: "Take me back to this!!"
+        caption: "Take me back to this!!",
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       },
       3: {
         id: 3,
         authorId: "3"
-        caption: "throwback"
+        caption: "throwback",
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
     likes: {
       1: {
         userId: 1,
-        postId: 1,
+        commentId: 3
       },
       2: {
         userId: 2,
@@ -89,10 +89,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    post: ["Post cannot be blank"],
-    comment: ["Comment cannot be blank"],
+    login: ["Incorrect username/password combination"]
   },
-  session: { currentUserId: 1 }
+  session: { currentUserId: 3 }
 }
 ```
