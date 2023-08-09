@@ -9,27 +9,31 @@ Insta is the instagram clone, a social media platform for photo sharing. It allo
 * Users can sign up for an account securely. 
 * Authentication will ensure that only registered users can access the platform.
 
-3. ### User Profiles(1 Day): 
-* Each user has a unique profile where they can upload a profile picture, write a bio, and update their contact information.
-
-4. ### Image Upload and Display(1 Day): 
+3. ### Image Upload and Display and User Feed(2 Days): 
 * Users can upload images from their devices and share them with their followers. These images are displayed in the user's profile and the main feed.
-
-5. ### User Feed(2 Days): 
 * The main feed shows a chronological stream of posts from users that the logged-in user follows. The latest posts appear at the top, allowing users to stay updated on their friends' activities.
 
-6. ### Like and Comment(1 Day): 
-* Users can interact with posts by liking them or leaving comments, fostering engagement and interaction among users.
+4. ### Likes (1 Day): 
+* Users can interact with posts by liking them, fostering engagement and interaction among users.
 
-7. ### Follow and Unfollow:(1 Day)
+5. ### Comment(1 Day):
+* Users can interact with posts writing comments.
+
+6. ### Follow and Unfollow:(1 Day)
 * Users can follow other users to receive their posts in their feed. They can also unfollow users at any time.
 
+7. ### Production Readme(1 Day)
+
 ## Bonus features
-1. Explore Page: 
+1. ### User Profiles(1 Day): 
+* Each user has a unique profile where they can upload a profile picture, write a bio, and update their contact information.
+
+2. Explore Page: 
 * The explore page helps users discover popular and trending posts from a variety of users, even if they are not following them.
 
-2. Search Functionality: 
+3. Search Functionality: 
 * Users can search for specific posts or other users using keywords or names.
 
-3. Notifications: 
+4. Notifications: 
 * The app sends notifications to users for actions such as receiving likes, comments, or new followers, ensuring they stay informed about their social activity.
+
