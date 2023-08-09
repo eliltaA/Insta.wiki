@@ -3,8 +3,8 @@
 
 # API Endpoints
 ### `Users`
-`GET /api/users`
-`POST /api/users`
+* `GET /api/users`
+* `POST /api/users`
 
 ### Session
 * `POST /api/session`
