@@ -11,6 +11,8 @@
 | `created_at`      | datetime  | not null               |
 | `updated_at`      | datetime  | not null               |
 
+* index on `[username, email, session_token], unique: true`
+
 # `followings`
 | Column Name   | Data Type | Details                        |
 |---------------|-----------|--------------------------------|
@@ -20,6 +22,10 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
+* `follower_id` references `users`
+* `followee_id` references `users`
+* index on `[follower_id, followee_id], unique: true`
+
 # `posts`
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
@@ -28,6 +34,8 @@
 | `caption`    | text      | optional                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+
+* `author_id` references `users`
 
 # `likes`
 | Column Name  | Data Type | Details                        |
@@ -39,6 +47,11 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
+* `user_id` references `users`
+* `post_id` references `posts`
+* `comment_id` references `comments`
+* index on `[user_id, post_id, comment_id], unique: true`
+
 # `comments`
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
@@ -48,3 +61,7 @@
 | `post_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+
+* `user_id` references `users`
+* `post_id` references `posts`
+* index on `[user_id, post_id], unique: true`
