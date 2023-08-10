@@ -42,15 +42,13 @@
 |--------------|-----------|--------------------------------|
 | `id`         | bigint    | not null, primary key          |
 | `user_id`    | integer   | not null, indexed, foreign key |
-| `post_id`    | integer   | not null, indexed, foreign key |
-| `comment_id` | integer   | not null, indexed, foreign key |
+| `likeable_id`    | integer   | not null, indexed, foreign key |
+| `likeable_type` | string   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 * `user_id` references `users`
-* `post_id` references `posts`
-* `comment_id` references `comments`
-* index on `[user_id, post_id, comment_id], unique: true`
+* index on `[user_id, likeable_id], unique: true`
 
 # `comments`
 | Column Name  | Data Type | Details                        |
