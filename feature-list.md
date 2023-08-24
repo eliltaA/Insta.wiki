@@ -28,7 +28,7 @@ Insta is the instagram clone, a social media platform for photo sharing. It allo
 7. ### Production Readme(1 Day)
 
 ## Bonus features
-1. ### User Profiles(1 Day): 
+1.  User Profiles(1 Day): 
 * Each user has a unique profile where they can upload a profile picture, write a bio, and update their contact information.
 
 2. Explore Page: 
